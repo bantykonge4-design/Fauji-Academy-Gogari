@@ -1,547 +1,231 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="mr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>फौजी अकॅडमी गोगरी | Fauji Academy Gogari</title>
-  <meta name="description" content="फौजी अकॅडमी गोगरी — संचालक माजी सैनिक विनोद दादा पवार यांच्या मार्गदर्शनाखालील शारीरिक व लेखी तयारी, फोटो स्लायडर आणि यशस्वी विद्यार्थ्यांचे निकाल." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>फौजी अकॅडमी गोगरी | पोलीस व सैन्य भरती प्रशिक्षण</title>
+  <meta name="description" content="फौजी अकॅडमी गोगरी, मंगरुळपीर, वाशिम येथे माजी सैनिक विनोद दादा पवार यांच्या मार्गदर्शनाखाली शारीरिक सराव आणि लेखी परीक्षेची तयारी.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#123d2a">
+  <meta name="author" content="फौजी अकॅडमी गोगरी">
+  <meta name="keywords" content="Fauji Academy Gogari, फौजी अकॅडमी गोगरी, पोलीस भरती प्रशिक्षण गोगरी, सैन्य भरती तयारी, मंगरुळपीर, वाशिम, physical training, written exam preparation">
+  <link rel="canonical" href="https://bantykonge4-design.github.io/Fauji-Academy-Gogari/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="mr_IN">
+  <meta property="og:site_name" content="फौजी अकॅडमी गोगरी">
+  <meta property="og:title" content="फौजी अकॅडमी गोगरी | भरती प्रशिक्षण">
+  <meta property="og:description" content="शारीरिक सराव, लेखी परीक्षा तयारी आणि अकॅडमीचे यशस्वी विद्यार्थी.">
+  <meta property="og:url" content="https://bantykonge4-design.github.io/Fauji-Academy-Gogari/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"EducationalOrganization",
+    "name":"फौजी अकॅडमी गोगरी",
+    "alternateName":"Fauji Academy Gogari",
+    "description":"पोलीस व सैन्य भरतीसाठी शारीरिक प्रशिक्षण आणि लेखी परीक्षेची तयारी.",
+    "founder":"विनोद दादा पवार",
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"गोगरी",
+      "addressRegion":"महाराष्ट्र",
+      "addressCountry":"IN"
+    },
+    "areaServed":["गोगरी","मंगरुळपीर","वाशिम","महाराष्ट्र"],
+    "knowsAbout":["पोलीस भरती तयारी","सैन्य भरती तयारी","शारीरिक प्रशिक्षण","लेखी परीक्षा तयारी"],
+    "url":"https://bantykonge4-design.github.io/Fauji-Academy-Gogari/"
+  }
+  </script>
   <style>
-    :root {
-      --primary: #1b3b2b;
-      --accent: #d97706;
-      --bg: #f4f6f5;
-      --card: #ffffff;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --border: #e5e7eb;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    header {
-      background: var(--primary);
-      color: #fff;
-      padding: 14px 20px;
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
-    }
-
-    .nav-wrap {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 1.15rem;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 18px;
-      font-size: 0.95rem;
-    }
-
-    .nav-links a {
-      color: #fff;
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    .nav-links a:hover {
-      color: #fbbf24;
-    }
-
-    .container {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 20px 16px 48px;
-    }
-
-    /* Continuous Auto Photo Slider */
-    .slider-box {
-      position: relative;
-      width: 100%;
-      height: 360px;
-      border-radius: 16px;
-      overflow: hidden;
-      background: #111827;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-    }
-
-    .slide {
-      position: absolute;
-      inset: 0;
-      opacity: 0;
-      transition: opacity 0.7s ease;
-      display: flex;
-      align-items: flex-end;
-    }
-
-    .slide.active {
-      opacity: 1;
-      z-index: 1;
-    }
-
-    .slide img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .slide-caption {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      padding: 18px 20px;
-      background: linear-gradient(transparent, rgba(0, 0, 0, 0.78));
-      color: #fff;
-      font-weight: 600;
-    }
-
-    .slider-controls {
-      margin-top: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .dots {
-      display: flex;
-      gap: 8px;
-    }
-
-    .dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      border: none;
-      background: #cbd5e1;
-      cursor: pointer;
-    }
-
-    .dot.active {
-      background: var(--primary);
-      transform: scale(1.2);
-    }
-
-    .btn {
-      background: var(--primary);
-      color: #fff;
-      border: none;
-      padding: 9px 16px;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .btn.accent {
-      background: var(--accent);
-    }
-
-    .btn:hover {
-      opacity: 0.92;
-    }
-
-    section {
-      margin-top: 34px;
-    }
-
-    .section-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 16px;
-      flex-wrap: wrap;
-    }
-
-    h2 {
-      font-size: 1.35rem;
-      color: var(--primary);
-    }
-
-    /* Academy Info Grid */
-    .info-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 14px;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-    }
-
-    .card h3 {
-      font-size: 1.05rem;
-      color: var(--primary);
-      margin-bottom: 6px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    /* Results Grid */
-    .results-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 16px;
-    }
-
-    .result-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-    }
-
-    .result-card img {
-      width: 100%;
-      height: 190px;
-      object-fit: cover;
-      background: #e5e7eb;
-      display: block;
-    }
-
-    .result-body {
-      padding: 12px 14px;
-    }
-
-    .result-name {
-      font-weight: 700;
-      font-size: 1rem;
-    }
-
-    .result-post {
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 0.9rem;
-      margin-top: 2px;
-    }
-
-    /* Modal */
-    .modal-backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.55);
-      z-index: 100;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal {
-      background: #fff;
-      width: 100%;
-      max-width: 420px;
-      border-radius: 14px;
-      padding: 20px;
-    }
-
-    .modal h3 {
-      margin-bottom: 12px;
-      color: var(--primary);
-    }
-
-    .field {
-      margin-bottom: 12px;
-    }
-
-    .field label {
-      display: block;
-      font-size: 0.88rem;
-      margin-bottom: 4px;
-      font-weight: 600;
-    }
-
-    .field input {
-      width: 100%;
-      padding: 9px 10px;
-      border: 1px solid #d1d5db;
-      border-radius: 8px;
-      font-size: 0.95rem;
-    }
-
-    .modal-actions {
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 20px 16px;
-      color: var(--muted);
-      font-size: 0.88rem;
-      border-top: 1px solid var(--border);
-      background: #fff;
-    }
-
-    @media (max-width: 600px) {
-      .slider-box {
-        height: 240px;
-      }
-    }
+    :root{--green:#123d2a;--green2:#1e6845;--gold:#f4b544;--ink:#18251e;--muted:#66756b;--paper:#f5f8f5;--white:#fff;--line:#e1e9e2;--shadow:0 18px 50px rgba(16,53,35,.10);}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:85px}
+    body{font-family:"Noto Sans Devanagari",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.7}
+    a{color:inherit}img{max-width:100%}
+    .topbar{background:#0b291c;color:#e9f4ec;text-align:center;padding:7px 14px;font-size:.83rem}
+    header{position:sticky;top:0;z-index:30;background:rgba(18,61,42,.97);color:white;box-shadow:0 5px 22px #0b291c20}
+    .nav{max-width:1160px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.06rem;text-decoration:none}
+    .brand-mark{width:43px;height:43px;border-radius:13px;background:var(--gold);color:var(--green);display:grid;place-items:center;font-weight:900;font-size:1.2rem}
+    nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+    nav a{text-decoration:none;font-size:.92rem;font-weight:600;color:#f2f8f3}
+    nav a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:11px 17px;background:var(--green2);color:white;text-decoration:none;font-family:inherit;font-size:.94rem;font-weight:600;cursor:pointer}
+    .nav-cta{background:var(--gold);color:#193a28}
+    .wrap{width:min(1160px,calc(100% - 34px));margin:auto}
+    .hero{padding:46px 0 28px;display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+    .eyebrow{display:inline-block;background:#e5f1e7;color:var(--green2);padding:6px 12px;border-radius:30px;font-size:.82rem;font-weight:700;margin-bottom:15px}
+    h1{font-size:clamp(2rem,5vw,3.55rem);line-height:1.22;letter-spacing:-.03em;color:var(--green);margin-bottom:18px}
+    .hero p{color:var(--muted);font-size:1.07rem;max-width:620px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+    .btn.gold{background:var(--gold);color:#173a27}.btn.outline{background:white;color:var(--green);border:1px solid var(--line)}
+    .hero-visual{border-radius:26px;overflow:hidden;min-height:340px;background:linear-gradient(145deg,#183d2b,#55765e);position:relative;box-shadow:var(--shadow)}
+    .hero-visual img{width:100%;height:100%;min-height:340px;object-fit:cover;display:block}
+    .visual-label{position:absolute;bottom:0;left:0;right:0;padding:25px;color:white;background:linear-gradient(transparent,#061b11d9);font-weight:700}
+    .trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 32px}
+    .trust{background:white;border:1px solid var(--line);padding:17px;border-radius:14px;text-align:center}
+    .trust strong{display:block;color:var(--green);font-size:1rem}.trust span{font-size:.83rem;color:var(--muted)}
+    section{padding:42px 0}
+    .section-head{text-align:center;max-width:740px;margin:0 auto 26px}
+    .section-head h2{font-size:clamp(1.55rem,3vw,2.2rem);color:var(--green);line-height:1.35;margin-bottom:9px}
+    .section-head p{color:var(--muted)}
+    .slider{position:relative;border-radius:22px;overflow:hidden;background:#0e2418;box-shadow:var(--shadow)}
+    .slide{display:none;position:relative;height:clamp(230px,48vw,490px)}
+    .slide.active{display:block}.slide img{width:100%;height:100%;object-fit:cover}
+    .slide-caption{position:absolute;bottom:0;left:0;right:0;padding:30px 24px 22px;color:white;font-size:1.1rem;font-weight:700;background:linear-gradient(transparent,#061b11db)}
+    .slider-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:13px}
+    .dots{display:flex;gap:8px}.dot{width:10px;height:10px;border:0;border-radius:50%;background:#bdc9c0;cursor:pointer}.dot.active{background:var(--green2);transform:scale(1.25)}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{background:white;border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:0 5px 20px #183d2b08}
+    .card-icon{width:46px;height:46px;border-radius:13px;background:#e9f3eb;display:grid;place-items:center;font-size:1.35rem;margin-bottom:14px}
+    .card h3{color:var(--green);font-size:1.08rem;margin-bottom:8px}.card p{color:var(--muted);font-size:.94rem}
+    .results{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+    .result{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden}
+    .result img{width:100%;height:220px;object-fit:cover;background:#e8eee9}
+    .result-body{padding:16px}.result-name{font-weight:800;color:var(--green)}.result-post{color:#a56300;font-weight:600;font-size:.9rem}
+    .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:25px;border:1px dashed #cbd8ce;border-radius:15px}
+    .faq-list{max-width:850px;margin:auto;display:grid;gap:11px}
+    details{background:white;border:1px solid var(--line);border-radius:13px;padding:16px 19px}
+    summary{cursor:pointer;font-weight:700;color:var(--green)}details p{padding-top:10px;color:var(--muted)}
+    .contact-panel{background:var(--green);color:white;border-radius:23px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .contact-panel h2{font-size:1.7rem;margin-bottom:8px}.contact-panel p{color:#dcebe0}
+    footer{margin-top:38px;background:#0b291c;color:#d7e5da;padding:28px 16px;text-align:center;font-size:.9rem}
+    footer a{color:var(--gold)}
+    .modal-backdrop{display:none;position:fixed;inset:0;background:#06160dcc;z-index:60;align-items:center;justify-content:center;padding:18px}
+    .modal-backdrop.open{display:flex}.modal{width:min(460px,100%);background:white;border-radius:18px;padding:24px;max-height:90vh;overflow:auto}
+    .modal h3{color:var(--green);margin-bottom:15px}.field{margin-bottom:13px}.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:5px}.field input{width:100%;padding:11px;border:1px solid #ccd8ce;border-radius:9px;font:inherit}
+    .modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:15px}
+    .small{font-size:.8rem;color:var(--muted);margin-top:10px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.hero-visual{min-height:260px}.hero-visual img{min-height:260px}.grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.nav{padding:11px 15px}.brand{font-size:.93rem}.brand-mark{width:37px;height:37px}nav{gap:11px}nav a{font-size:.8rem}.nav-cta{display:none}.wrap{width:min(100% - 26px,1160px)}.hero{padding-top:28px}.trust-row{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.contact-panel{padding:23px}.slide-caption{font-size:.94rem;padding:22px 15px}}
   </style>
 </head>
 <body>
+  <div class="topbar">शिस्त • मेहनत • ध्येयपूर्ती | गोगरी, मंगरुळपीर, वाशिम</div>
   <header>
-    <div class="nav-wrap">
-      <div class="brand">
-        <span>फौजी अकॅडमी गोगरी</span>
-      </div>
-      <nav class="nav-links">
-        <a href="#slider">फोटो</a>
-        <a href="#info">माहिती</a>
-        <a href="#results">निकाल</a>
+    <div class="nav">
+      <a class="brand" href="#home" aria-label="फौजी अकॅडमी गोगरी मुख्यपृष्ठ"><span class="brand-mark">FA</span><span>फौजी अकॅडमी गोगरी</span></a>
+      <nav aria-label="मुख्य मेनू">
+        <a href="#academy">अकॅडमी</a><a href="#gallery">फोटो</a><a href="#results">निकाल</a><a href="#faq">प्रश्न</a>
       </nav>
+      <a class="nav-cta" href="#contact">अकॅडमी माहिती</a>
     </div>
   </header>
+  <main id="home" class="wrap">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">भरती तयारीसाठी मार्गदर्शन</span>
+        <h1>ध्येय मोठे ठेवा.<br>मेहनत रोज करा.</h1>
+        <p><strong>फौजी अकॅडमी गोगरी</strong> येथे माजी सैनिक विनोद दादा पवार यांच्या मार्गदर्शनाखाली पोलीस व सैन्य भरतीसाठी शारीरिक सराव आणि लेखी परीक्षेची तयारी.</p>
+        <div class="hero-actions"><a class="btn gold" href="#academy">प्रशिक्षण जाणून घ्या</a><a class="btn outline" href="#results">विद्यार्थ्यांचे निकाल</a></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=85" alt="मैदानी शारीरिक प्रशिक्षण आणि फिटनेस सराव" fetchpriority="high">
+        <div class="visual-label">फौजी अकॅडमी गोगरी<br><small>संचालक: माजी सैनिक विनोद दादा पवार</small></div>
+      </div>
+    </section>
+    <div class="trust-row" aria-label="प्रशिक्षणाचे प्रमुख भाग">
+      <div class="trust"><strong>शारीरिक सराव</strong><span>Physical Training</span></div>
+      <div class="trust"><strong>लेखी तयारी</strong><span>Written Exam Preparation</span></div>
+      <div class="trust"><strong>भरती मार्गदर्शन</strong><span>Recruitment Guidance</span></div>
+    </div>
 
-  <main class="container">
-    <!-- Auto Photo Slider -->
-    <section id="slider" style="margin-top: 0;">
-      <div class="slider-box" id="sliderBox"></div>
-      <div class="slider-controls">
-        <div class="dots" id="sliderDots"></div>
-        <div>
-          <input type="file" id="slidePhotoInput" accept="image/*" multiple hidden />
-          <button class="btn accent" type="button" id="addSlidePhotosBtn">+ तुमचे फोटो टाका</button>
-        </div>
+    <section id="gallery">
+      <div class="section-head"><span class="eyebrow">अकॅडमीचे क्षण</span><h2>प्रशिक्षण आणि उपक्रमांचे फोटो</h2><p>अकॅडमीच्या सराव, कार्यक्रम आणि विद्यार्थ्यांच्या आठवणी.</p></div>
+      <div class="slider" id="sliderBox" aria-label="फोटो स्लायडर"></div>
+      <div class="slider-bar"><div class="dots" id="sliderDots" aria-label="फोटो निवडा"></div><div><input type="file" id="slidePhotoInput" accept="image/*" multiple hidden><button class="btn" id="addSlidePhotosBtn" type="button">＋ फोटो जोडा</button></div></div>
+    </section>
+
+    <section id="academy">
+      <div class="section-head"><span class="eyebrow">आमच्याबद्दल</span><h2>अकॅडमीची माहिती</h2><p>भरतीच्या तयारीसाठी सातत्य, शिस्त आणि योग्य मार्गदर्शन महत्त्वाचे आहे.</p></div>
+      <div class="grid">
+        <article class="card"><div class="card-icon">🎖️</div><h3>अनुभवी मार्गदर्शन</h3><p>माजी सैनिक विनोद दादा पवार यांच्या मार्गदर्शनाखाली शिस्तबद्ध प्रशिक्षण.</p></article>
+        <article class="card"><div class="card-icon">🏃</div><h3>शारीरिक प्रशिक्षण</h3><p>रनिंग, ताकद, सहनशक्ती आणि भरतीच्या शारीरिक चाचण्यांसाठी सराव.</p></article>
+        <article class="card"><div class="card-icon">📘</div><h3>लेखी परीक्षा तयारी</h3><p>सराव प्रश्न, नियमित चाचण्या आणि अभ्यासातील मार्गदर्शन.</p></article>
+        <article class="card"><div class="card-icon">📍</div><h3>प्रशिक्षणाचे ठिकाण</h3><p>गोगरी, ता. मंगरुळपीर, जि. वाशिम, महाराष्ट्र.</p></article>
       </div>
     </section>
 
-    <!-- Academy Information -->
-    <section id="info">
-      <div class="section-header">
-        <h2>अकॅडमीची माहिती</h2>
-      </div>
-      <div class="info-grid">
-        <div class="card">
-          <h3>संचालक व मार्गदर्शन</h3>
-          <p>माजी सैनिक विनोद दादा पवार यांच्या थेट मार्गदर्शनाखाली शिस्तबद्ध आणि दर्जेदार प्रशिक्षण.</p>
-        </div>
-        <div class="card">
-          <h3>शारीरिक सराव (Physical)</h3>
-          <p>दररोज सकाळी रनिंग, पुश-अप्स, पुल-अप्स आणि ग्राउंड ट्रायलचा नियमित सराव.</p>
-        </div>
-        <div class="card">
-          <h3>लेखी परीक्षा तयारी</h3>
-          <p>सराव प्रश्नपत्रिका, स्पष्टीकरण आणि नियमित चाचण्यांद्वारे अचूक तयारी.</p>
-        </div>
-        <div class="card">
-          <h3>ठिकाण</h3>
-          <p>फौजी अकॅडमी गोगरी — शारीरिक व लेखी तयारीसाठी समर्पित प्रशिक्षण केंद्र.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Results Section -->
     <section id="results">
-      <div class="section-header">
-        <h2>यशस्वी विद्यार्थी (निकाल)</h2>
-        <button class="btn" type="button" id="openResultModalBtn">+ नवीन निकाल जोडा</button>
+      <div class="section-head"><span class="eyebrow">प्रेरणादायी यश</span><h2>यशस्वी विद्यार्थी आणि निवडी</h2><p>अकॅडमीतील विद्यार्थ्यांच्या निवडी व यशाची माहिती येथे प्रदर्शित करा.</p></div>
+      <div style="text-align:center;margin-bottom:18px"><button class="btn gold" id="openResultModalBtn" type="button">＋ विद्यार्थी निकाल जोडा</button></div>
+      <div class="results" id="resultsGrid"></div>
+    </section>
+
+    <section id="faq">
+      <div class="section-head"><span class="eyebrow">माहिती आणि मार्गदर्शन</span><h2>वारंवार विचारले जाणारे प्रश्न</h2><p>फौजी अकॅडमी गोगरीच्या प्रशिक्षणाविषयी सामान्य माहिती.</p></div>
+      <div class="faq-list">
+        <details><summary>फौजी अकॅडमी गोगरी येथे कोणते प्रशिक्षण दिले जाते?</summary><p>अकॅडमीमध्ये पोलीस व सैन्य भरतीसाठी शारीरिक सराव आणि लेखी परीक्षेच्या तयारीसाठी मार्गदर्शन दिले जाते.</p></details>
+        <details><summary>अकॅडमीचे संचालक कोण आहेत?</summary><p>अकॅडमीचे संचालक माजी सैनिक विनोद दादा पवार आहेत.</p></details>
+        <details><summary>फौजी अकॅडमी गोगरी कुठे आहे?</summary><p>फौजी अकॅडमी गोगरी, ता. मंगरुळपीर, जि. वाशिम, महाराष्ट्र येथे आहे.</p></details>
+        <details><summary>भरतीसाठी शारीरिक आणि लेखी दोन्ही तयारी करता येते का?</summary><p>होय. वेबसाइटवरील अकॅडमी माहितीनुसार शारीरिक सराव आणि लेखी परीक्षेच्या तयारीचे मार्गदर्शन उपलब्ध आहे.</p></details>
       </div>
-      <div class="results-grid" id="resultsGrid"></div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-panel"><div><h2>तुमचे ध्येय — आमचा सराव</h2><p>अकॅडमीविषयी अधिक माहिती आणि प्रशिक्षणाबद्दल चौकशी करा.</p><p><strong>ठिकाण:</strong> गोगरी, मंगरुळपीर, वाशिम, महाराष्ट्र</p></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Gogari+Mangrulpir+Washim+Maharashtra" target="_blank" rel="noopener">नकाशावर ठिकाण पाहा ↗</a></div>
     </section>
   </main>
+  <footer>© <span id="year"></span> फौजी अकॅडमी गोगरी | संचालक: विनोद दादा पवार | वेबसाइट निर्मिती: गौरव कोंगे<br><a href="#home">मुख्यपृष्ठावर जा ↑</a></footer>
 
-  <footer>
-    फौजी अकॅडमी गोगरी | संचालक: विनोद दादा पवार | निर्मिती: गौरव कोंगे
-  </footer>
-
-  <!-- Add Result Modal -->
-  <div class="modal-backdrop" id="resultModal">
-    <div class="modal">
-      <h3>नवीन निकाल जोडा</h3>
-      <div class="field">
-        <label for="studentName">विद्यार्थ्याचे नाव</label>
-        <input type="text" id="studentName" placeholder="उदा. राहुल जाधव" />
-      </div>
-      <div class="field">
-        <label for="studentPost">निवड झालेले पद / भरती</label>
-        <input type="text" id="studentPost" placeholder="उदा. भारतीय सैन्य / पोलीस भरती" />
-      </div>
-      <div class="field">
-        <label for="studentPhoto">फोटो निवडा</label>
-        <input type="file" id="studentPhoto" accept="image/*" />
-      </div>
-      <div class="modal-actions">
-        <button class="btn" type="button" id="closeResultModalBtn" style="background:#6b7280;">रद्द करा</button>
-        <button class="btn accent" type="button" id="saveResultBtn">सेव्ह करा</button>
-      </div>
+  <div class="modal-backdrop" id="resultModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal"><h3 id="modalTitle">नवीन विद्यार्थी निकाल जोडा</h3>
+      <div class="field"><label for="studentName">विद्यार्थ्याचे नाव *</label><input id="studentName" maxlength="90" placeholder="विद्यार्थ्याचे पूर्ण नाव"></div>
+      <div class="field"><label for="studentPost">निवड / पद</label><input id="studentPost" maxlength="120" placeholder="उदा. पोलीस भरती / सैन्य"></div>
+      <div class="field"><label for="studentPhoto">विद्यार्थ्याचा फोटो</label><input id="studentPhoto" type="file" accept="image/*"></div>
+      <div class="modal-actions"><button class="btn outline" id="closeResultModalBtn" type="button">रद्द</button><button class="btn gold" id="saveResultBtn" type="button">सेव्ह करा</button></div>
+      <p class="small">टीप: या ब्राउझरमध्ये जोडलेली माहिती या डिव्हाइसवरच सेव्ह होते. सर्वांसाठी कायमस्वरूपी प्रकाशित करण्यासाठी प्रशासकीय डेटाबेस आवश्यक आहे.</p>
     </div>
   </div>
-
-  <script>
-    const defaultSlides = [
-      {
-        src: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=80",
-        caption: "फौजी अकॅडमी गोगरी — सकाळचा शारीरिक सराव"
-      },
-      {
-        src: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80",
-        caption: "माजी सैनिक विनोद दादा पवार यांच्या मार्गदर्शनाखाली प्रशिक्षण"
-      },
-      {
-        src: "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=1200&q=80",
-        caption: "ग्राउंड आणि लेखी परीक्षेची परिपूर्ण तयारी"
-      }
-    ];
-
-    const defaultResults = [
-      {
-        name: "यशस्वी उमेदवार १",
-        post: "निवड — फौजी अकॅडमी गोगरी",
-        photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
-      },
-      {
-        name: "यशस्वी उमेदवार २",
-        post: "निवड — फौजी अकॅडमी गोगरी",
-        photo: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80"
-      }
-    ];
-
-    let slides = [...defaultSlides];
-    let currentSlide = 0;
-    let results = [...defaultResults];
-
-    const sliderBox = document.getElementById("sliderBox");
-    const sliderDots = document.getElementById("sliderDots");
-    const resultsGrid = document.getElementById("resultsGrid");
-
-    function renderSlider() {
-      sliderBox.innerHTML = slides
-        .map(
-          (item, idx) => `
-          <div class="slide ${idx === currentSlide ? "active" : ""}">
-            <img src="${item.src}" alt="${item.caption}" />
-            <div class="slide-caption">${item.caption}</div>
-          </div>`
-        )
-        .join("");
-
-      sliderDots.innerHTML = slides
-        .map(
-          (_, idx) =>
-            `<button class="dot ${idx === currentSlide ? "active" : ""}" type="button" onclick="goToSlide(${idx})"></button>`
-        )
-        .join("");
-    }
-
-    function goToSlide(index) {
-      currentSlide = (index + slides.length) % slides.length;
-      renderSlider();
-    }
-
-    setInterval(() => {
-      if (slides.length > 1) {
-        goToSlide(currentSlide + 1);
-      }
-    }, 3000);
-
-    document.getElementById("addSlidePhotosBtn").addEventListener("click", () => {
-      document.getElementById("slidePhotoInput").click();
-    });
-
-    document.getElementById("slidePhotoInput").addEventListener("change", (e) => {
-      const files = Array.from(e.target.files || []);
-      if (!files.length) return;
-
-      const uploaded = files.map((file, i) => ({
-        src: URL.createObjectURL(file),
-        caption: `फौजी अकॅडमी गोगरी — फोटो ${i + 1}`
-      }));
-
-      slides = uploaded;
-      currentSlide = 0;
-      renderSlider();
-    });
-
-    function renderResults() {
-      resultsGrid.innerHTML = results
-        .map(
-          (r) => `
-          <div class="result-card">
-            <img src="${r.photo}" alt="${r.name}" />
-            <div class="result-body">
-              <div class="result-name">${r.name}</div>
-              <div class="result-post">${r.post}</div>
-            </div>
-          </div>`
-        )
-        .join("");
-    }
-
-    const modal = document.getElementById("resultModal");
-    document.getElementById("openResultModalBtn").addEventListener("click", () => {
-      modal.classList.add("open");
-    });
-    document.getElementById("closeResultModalBtn").addEventListener("click", () => {
-      modal.classList.remove("open");
-    });
-
-    document.getElementById("saveResultBtn").addEventListener("click", () => {
-      const name = document.getElementById("studentName").value.trim();
-      const post = document.getElementById("studentPost").value.trim() || "निवड";
-      const fileInput = document.getElementById("studentPhoto");
-
-      if (!name) return;
-
-      const photoUrl =
-        fileInput.files && fileInput.files[0]
-          ? URL.createObjectURL(fileInput.files[0])
-          : "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80";
-
-      results.unshift({ name, post, photo: photoUrl });
-      renderResults();
-
-      document.getElementById("studentName").value = "";
-      document.getElementById("studentPost").value = "";
-      fileInput.value = "";
-      modal.classList.remove("open");
-    });
-
-    renderSlider();
-    renderResults();
-  </script>
+<script>
+const defaultSlides=[
+ {src:"https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=80",caption:"फौजी अकॅडमी गोगरी — शारीरिक प्रशिक्षण"},
+ {src:"https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80",caption:"शिस्त, मेहनत आणि सातत्यपूर्ण सराव"},
+ {src:"https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=1200&q=80",caption:"भरतीच्या तयारीसाठी मार्गदर्शन"}
+];
+const storeKey="faujiGogariSiteV2";
+let saved={slides:defaultSlides,results:[]};
+try{const parsed=JSON.parse(localStorage.getItem(storeKey)||"null");if(parsed){saved.slides=parsed.slides||defaultSlides;saved.results=parsed.results||[]}}catch(e){}
+let slides=saved.slides,current=0,results=saved.results;
+const $=id=>document.getElementById(id);
+function persist(){try{localStorage.setItem(storeKey,JSON.stringify({slides,results}))}catch(e){alert("फोटो/माहितीची स्टोरेज मर्यादा पूर्ण झाली. कमी आकाराचा फोटो वापरा.")}}
+function renderSlider(){
+  if(!slides.length){$("sliderBox").innerHTML='<div class="empty">फोटो उपलब्ध नाहीत.</div>';return}
+  $("sliderBox").innerHTML=slides.map((s,i)=>`<div class="slide ${i===current?"active":""}"><img src="${s.src}" alt="${escapeHtml(s.caption)}" loading="${i===0?"eager":"lazy"}"><div class="slide-caption">${escapeHtml(s.caption)}</div></div>`).join("");
+  $("sliderDots").innerHTML=slides.map((_,i)=>`<button class="dot ${i===current?"active":""}" type="button" aria-label="फोटो ${i+1}" data-slide="${i}"></button>`).join("");
+  $("sliderDots").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{current=+b.dataset.slide;renderSlider()}))
+}
+function renderResults(){
+  $("resultsGrid").innerHTML=results.length?results.map(r=>`<article class="result"><img src="${r.photo||""}" alt="${escapeHtml(r.name)}" loading="lazy"><div class="result-body"><div class="result-name">${escapeHtml(r.name)}</div><div class="result-post">${escapeHtml(r.post||"निवड")}</div></div></article>`).join(""):'<div class="empty">विद्यार्थ्यांचे अधिकृत निकाल लवकरच येथे प्रदर्शित केले जातील.</div>'
+}
+function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+$("addSlidePhotosBtn").addEventListener("click",()=>$("slidePhotoInput").click());
+$("slidePhotoInput").addEventListener("change",async e=>{
+ const files=[...e.target.files];if(!files.length)return;
+ const converted=await Promise.all(files.map(file=>compressImage(file,1100,.78).then(src=>({src,caption:"फौजी अकॅडमी गोगरी — अकॅडमीचा फोटो"}))));
+ slides=converted;current=0;persist();renderSlider();e.target.value="";
+});
+function compressImage(file,max=900,quality=.75){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onerror=reject;reader.onload=()=>{const img=new Image();img.onerror=reject;img.onload=()=>{const scale=Math.min(1,max/Math.max(img.width,img.height)),canvas=document.createElement("canvas");canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);canvas.getContext("2d").drawImage(img,0,0,canvas.width,canvas.height);resolve(canvas.toDataURL("image/jpeg",quality))};img.src=reader.result};reader.readAsDataURL(file)})}
+const modal=$("resultModal");
+$("openResultModalBtn").addEventListener("click",()=>modal.classList.add("open"));
+$("closeResultModalBtn").addEventListener("click",()=>modal.classList.remove("open"));
+modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("open")});
+$("saveResultBtn").addEventListener("click",async()=>{
+ const name=$("studentName").value.trim(),post=$("studentPost").value.trim()||"निवड";
+ if(!name){$("studentName").focus();alert("विद्यार्थ्याचे नाव भरा.");return}
+ let photo="";
+ const file=$("studentPhoto").files[0];
+ if(file){try{photo=await compressImage(file,750,.68)}catch(e){alert("फोटो वाचता आला नाही.");return}}
+ results.unshift({name,post,photo});persist();renderResults();
+ $("studentName").value="";$("studentPost").value="";$("studentPhoto").value="";modal.classList.remove("open");
+});
+setInterval(()=>{if(slides.length>1){current=(current+1)%slides.length;renderSlider()}},4500);
+$("year").textContent=new Date().getFullYear();
+renderSlider();renderResults();
+</script>
 </body>
-</html>
+  </html>
+  
