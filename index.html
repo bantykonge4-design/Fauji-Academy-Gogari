@@ -34,7 +34,7 @@
       "addressRegion":"महाराष्ट्र",
       "addressCountry":"IN"
     },
-    "areaServed":["गोगरी","मंगरुळपीर","वाशिम","महाराष्ट्र"],
+    "areaServed":["गोगरी","मंगरुळपीर","वाशिम","महाराष्ट्र"],\n    "sameAs":[],\n    "geo":{"@type":"GeoCoordinates","latitude":null,"longitude":null},
     "knowsAbout":["पोलीस भरती तयारी","सैन्य भरती तयारी","शारीरिक प्रशिक्षण","लेखी परीक्षा तयारी"],
     "url":"https://bantykonge4-design.github.io/Fauji-Academy-Gogari/"
   }
@@ -53,13 +53,15 @@
     nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
     nav a{text-decoration:none;font-size:.92rem;font-weight:600;color:#f2f8f3}
     nav a:hover{color:var(--gold)}
+    .admin-login{display:none!important}
+    .admin-tools[hidden]{display:none!important}
     .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:11px 17px;background:var(--green2);color:white;text-decoration:none;font-family:inherit;font-size:.94rem;font-weight:600;cursor:pointer}
     .nav-cta{background:var(--gold);color:#193a28}
     .wrap{width:min(1160px,calc(100% - 34px));margin:auto}
-    .hero{padding:46px 0 28px;display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+    .hero{padding:34px 0 28px;display:flex;flex-direction:column;gap:22px;align-items:stretch}.hero-visual{order:0;width:100%;max-height:430px}.hero-copy{order:1;text-align:center}.hero-copy p{margin-inline:auto}.hero-actions{justify-content:center}
     .eyebrow{display:inline-block;background:#e5f1e7;color:var(--green2);padding:6px 12px;border-radius:30px;font-size:.82rem;font-weight:700;margin-bottom:15px}
     h1{font-size:clamp(2rem,5vw,3.55rem);line-height:1.22;letter-spacing:-.03em;color:var(--green);margin-bottom:18px}
-    .hero p{color:var(--muted);font-size:1.07rem;max-width:620px}
+    .hero p{color:var(--muted);font-size:1.07rem;max-width:760px}
     .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
     .btn.gold{background:var(--gold);color:#173a27}.btn.outline{background:white;color:var(--green);border:1px solid var(--line)}
     .hero-visual{border-radius:26px;overflow:hidden;min-height:340px;background:linear-gradient(145deg,#183d2b,#55765e);position:relative;box-shadow:var(--shadow)}
@@ -99,7 +101,7 @@
     .modal h3{color:var(--green);margin-bottom:15px}.field{margin-bottom:13px}.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:5px}.field input{width:100%;padding:11px;border:1px solid #ccd8ce;border-radius:9px;font:inherit}
     .modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:15px}
     .small{font-size:.8rem;color:var(--muted);margin-top:10px}
-    @media(max-width:900px){.hero{grid-template-columns:1fr}.hero-visual{min-height:260px}.hero-visual img{min-height:260px}.grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:900px){.hero-visual{min-height:260px}.hero-visual img{min-height:260px}.grid{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:620px){.nav{padding:11px 15px}.brand{font-size:.93rem}.brand-mark{width:37px;height:37px}nav{gap:11px}nav a{font-size:.8rem}.nav-cta{display:none}.wrap{width:min(100% - 26px,1160px)}.hero{padding-top:28px}.trust-row{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.contact-panel{padding:23px}.slide-caption{font-size:.94rem;padding:22px 15px}}
   </style>
 </head>
@@ -111,21 +113,22 @@
       <nav aria-label="मुख्य मेनू">
         <a href="#academy">अकॅडमी</a><a href="#gallery">फोटो</a><a href="#results">निकाल</a><a href="#faq">प्रश्न</a>
       </nav>
-      <a class="nav-cta" href="#contact">अकॅडमी माहिती</a>
+      <button class="admin-login" id="adminLoginBtn" type="button" aria-hidden="true" tabindex="-1">Admin Login</button><a class="nav-cta" href="#contact">अकॅडमी माहिती</a>
     </div>
   </header>
   <main id="home" class="wrap">
     <section class="hero">
-      <div>
+      <div class="hero-copy">
         <span class="eyebrow">भरती तयारीसाठी मार्गदर्शन</span>
         <h1>ध्येय मोठे ठेवा.<br>मेहनत रोज करा.</h1>
         <p><strong>फौजी अकॅडमी गोगरी</strong> येथे माजी सैनिक विनोद दादा पवार यांच्या मार्गदर्शनाखाली पोलीस व सैन्य भरतीसाठी शारीरिक सराव आणि लेखी परीक्षेची तयारी.</p>
         <div class="hero-actions"><a class="btn gold" href="#academy">प्रशिक्षण जाणून घ्या</a><a class="btn outline" href="#results">विद्यार्थ्यांचे निकाल</a></div>
       </div>
       <div class="hero-visual">
-        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=85" alt="मैदानी शारीरिक प्रशिक्षण आणि फिटनेस सराव" fetchpriority="high">
+        <img id="academyPhoto" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=85" alt="फौजी अकॅडमी गोगरी येथील प्रशिक्षण व अकॅडमीचा फोटो" fetchpriority="high">
         <div class="visual-label">फौजी अकॅडमी गोगरी<br><small>संचालक: माजी सैनिक विनोद दादा पवार</small></div>
       </div>
+      <div class="admin-tools" hidden style="text-align:center"><input type="file" id="academyPhotoInput" accept="image/*" hidden><button class="btn" id="academyPhotoBtn" type="button">अकॅडमीचा मुख्य फोटो बदला (Admin)</button></div>
     </section>
     <div class="trust-row" aria-label="प्रशिक्षणाचे प्रमुख भाग">
       <div class="trust"><strong>शारीरिक सराव</strong><span>Physical Training</span></div>
@@ -136,7 +139,7 @@
     <section id="gallery">
       <div class="section-head"><span class="eyebrow">अकॅडमीचे क्षण</span><h2>प्रशिक्षण आणि उपक्रमांचे फोटो</h2><p>अकॅडमीच्या सराव, कार्यक्रम आणि विद्यार्थ्यांच्या आठवणी.</p></div>
       <div class="slider" id="sliderBox" aria-label="फोटो स्लायडर"></div>
-      <div class="slider-bar"><div class="dots" id="sliderDots" aria-label="फोटो निवडा"></div><div><input type="file" id="slidePhotoInput" accept="image/*" multiple hidden><button class="btn" id="addSlidePhotosBtn" type="button">＋ फोटो जोडा</button></div></div>
+      <div class="slider-bar"><div class="dots" id="sliderDots" aria-label="फोटो निवडा"></div><div class="admin-tools" hidden><input type="file" id="slidePhotoInput" accept="image/*" multiple hidden><button class="btn" id="addSlidePhotosBtn" type="button">＋ फोटो बदला (Admin)</button></div></div>
     </section>
 
     <section id="academy">
@@ -151,7 +154,7 @@
 
     <section id="results">
       <div class="section-head"><span class="eyebrow">प्रेरणादायी यश</span><h2>यशस्वी विद्यार्थी आणि निवडी</h2><p>अकॅडमीतील विद्यार्थ्यांच्या निवडी व यशाची माहिती येथे प्रदर्शित करा.</p></div>
-      <div style="text-align:center;margin-bottom:18px"><button class="btn gold" id="openResultModalBtn" type="button">＋ विद्यार्थी निकाल जोडा</button></div>
+      <div class="admin-tools" style="text-align:center;margin-bottom:18px" hidden><button class="btn gold" id="openResultModalBtn" type="button">＋ निकाल व्यवस्थापन (Admin)</button></div>
       <div class="results" id="resultsGrid"></div>
     </section>
 
@@ -181,6 +184,27 @@
     </div>
   </div>
 <script>
+// Admin UI gate. Change this password before publishing. Static-site passwords are visible in source and are NOT secure authentication.
+const ADMIN_PASSWORD = "FaujiAdmin@2026";
+let adminMode = false;
+function updateAdminUI(){
+  document.querySelectorAll(".admin-tools").forEach(el=>el.hidden=!adminMode);
+  $("adminLoginBtn").textContent=adminMode?"Admin Logout":"Admin Login";
+}
+let brandTapCount=0,brandTapTimer;
+document.querySelector(".brand").addEventListener("click",(ev)=>{
+  // Normal link navigation still works; only quick repeated taps reveal the hidden admin prompt.
+  brandTapCount++;
+  clearTimeout(brandTapTimer);
+  brandTapTimer=setTimeout(()=>brandTapCount=0,2200);
+  if(brandTapCount>=5){ev.preventDefault();brandTapCount=0;$("adminLoginBtn").click();}
+});
+$("adminLoginBtn").addEventListener("click",()=>{
+  if(adminMode){adminMode=false;updateAdminUI();alert("Admin mode बंद केले.");return;}
+  const entered=prompt("Admin password टाका:");
+  if(entered===ADMIN_PASSWORD){adminMode=true;updateAdminUI();alert("Admin mode सुरू झाले. फोटो/निकाल व्यवस्थापन आता उपलब्ध आहे.");}
+  else if(entered!==null){alert("Password चुकीचा आहे.");}
+});
 const defaultSlides=[
  {src:"https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=80",caption:"फौजी अकॅडमी गोगरी — शारीरिक प्रशिक्षण"},
  {src:"https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80",caption:"शिस्त, मेहनत आणि सातत्यपूर्ण सराव"},
@@ -202,18 +226,31 @@ function renderResults(){
   $("resultsGrid").innerHTML=results.length?results.map(r=>`<article class="result"><img src="${r.photo||""}" alt="${escapeHtml(r.name)}" loading="lazy"><div class="result-body"><div class="result-name">${escapeHtml(r.name)}</div><div class="result-post">${escapeHtml(r.post||"निवड")}</div></div></article>`).join(""):'<div class="empty">विद्यार्थ्यांचे अधिकृत निकाल लवकरच येथे प्रदर्शित केले जातील.</div>'
 }
 function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-$("addSlidePhotosBtn").addEventListener("click",()=>$("slidePhotoInput").click());
-$("slidePhotoInput").addEventListener("change",async e=>{
+$("addSlidePhotosBtn").addEventListener("click",()=>{if(adminMode)$("slidePhotoInput").click()});
+$("slidePhotoInput").addEventListener("change",async e=>{if(!adminMode){e.target.value="";return}
  const files=[...e.target.files];if(!files.length)return;
  const converted=await Promise.all(files.map(file=>compressImage(file,1100,.78).then(src=>({src,caption:"फौजी अकॅडमी गोगरी — अकॅडमीचा फोटो"}))));
  slides=converted;current=0;persist();renderSlider();e.target.value="";
 });
 function compressImage(file,max=900,quality=.75){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onerror=reject;reader.onload=()=>{const img=new Image();img.onerror=reject;img.onload=()=>{const scale=Math.min(1,max/Math.max(img.width,img.height)),canvas=document.createElement("canvas");canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);canvas.getContext("2d").drawImage(img,0,0,canvas.width,canvas.height);resolve(canvas.toDataURL("image/jpeg",quality))};img.src=reader.result};reader.readAsDataURL(file)})}
+$("academyPhotoBtn").addEventListener("click",()=>{if(adminMode)$("academyPhotoInput").click()});
+$("academyPhotoInput").addEventListener("change",async e=>{
+ if(!adminMode){e.target.value="";return}
+ const file=e.target.files[0];if(!file)return;
+ try{
+   const src=await compressImage(file,1400,.8);
+   $("academyPhoto").src=src;
+   try{localStorage.setItem("faujiAcademyHeroPhoto",src)}catch(err){alert("फोटो खूप मोठा आहे. कमी आकाराचा फोटो निवडा.");}
+ }catch(err){alert("फोटो अपलोड करता आला नाही.")}
+ e.target.value="";
+});
+try{const heroSaved=localStorage.getItem("faujiAcademyHeroPhoto");if(heroSaved)$("academyPhoto").src=heroSaved}catch(e){}
+
 const modal=$("resultModal");
-$("openResultModalBtn").addEventListener("click",()=>modal.classList.add("open"));
+$("openResultModalBtn").addEventListener("click",()=>{if(adminMode)modal.classList.add("open")});
 $("closeResultModalBtn").addEventListener("click",()=>modal.classList.remove("open"));
 modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("open")});
-$("saveResultBtn").addEventListener("click",async()=>{
+$("saveResultBtn").addEventListener("click",async()=>{if(!adminMode)return;
  const name=$("studentName").value.trim(),post=$("studentPost").value.trim()||"निवड";
  if(!name){$("studentName").focus();alert("विद्यार्थ्याचे नाव भरा.");return}
  let photo="";
@@ -224,8 +261,7 @@ $("saveResultBtn").addEventListener("click",async()=>{
 });
 setInterval(()=>{if(slides.length>1){current=(current+1)%slides.length;renderSlider()}},4500);
 $("year").textContent=new Date().getFullYear();
-renderSlider();renderResults();
+renderSlider();renderResults();updateAdminUI();
 </script>
 </body>
-  </html>
-  
+</html>
